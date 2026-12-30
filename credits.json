@@ -1,0 +1,47 @@
+{
+ "hero": {
+  "page": "https://commons.wikimedia.org/wiki/File:Blick_auf_Kirchberg_(c)Kurt_Tropper.JPG",
+  "lic": "CC BY-SA 4.0",
+  "by": "Kitzbüheler Alpen - Brixental"
+ },
+ "square": {
+  "page": "https://commons.wikimedia.org/wiki/File:Dorfplatz_Kirchberg_202512.jpg",
+  "lic": "CC BY 4.0",
+  "by": "Jan Sobotka"
+ },
+ "church": {
+  "page": "https://commons.wikimedia.org/wiki/File:Kitzb%C3%BChel_Kirchen_Hahnenkamm.JPG",
+  "lic": "CC BY-SA 3.0",
+  "by": "Uoaei1"
+ },
+ "ski": {
+  "page": "https://commons.wikimedia.org/wiki/File:Hahnenkamm_202512_03.jpg",
+  "lic": "CC BY 4.0",
+  "by": "Jan Sobotka"
+ },
+ "kaiser": {
+  "page": "https://commons.wikimedia.org/wiki/File:Kaisergebirge_von_Aschau_im_Winter_01.JPG",
+  "lic": "CC BY-SA 3.0",
+  "by": "Uoaei1"
+ },
+ "sled": {
+  "page": "https://commons.wikimedia.org/wiki/File:La_Tzoumaz.jpg",
+  "lic": "CC BY-SA 3.0",
+  "by": "Valaistourisme"
+ },
+ "sleigh": {
+  "page": "https://commons.wikimedia.org/wiki/File:Pferdeschlitten_Obertauern.jpg",
+  "lic": "Public domain",
+  "by": "Gnadenalm in Obertauern"
+ },
+ "farm": {
+  "page": "https://commons.wikimedia.org/wiki/File:Branderhof_am_Wildpark_Aurach,_Tirol_1.JPG",
+  "lic": "CC BY-SA 3.0 at",
+  "by": "rufre (lenz-nenning.at)"
+ },
+ "salzburg": {
+  "page": "https://commons.wikimedia.org/wiki/File:Salzburg_(48489551981).jpg",
+  "lic": "CC BY 2.0",
+  "by": "Jorge Franganillo"
+ }
+}
